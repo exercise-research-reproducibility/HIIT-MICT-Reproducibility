@@ -1,0 +1,26 @@
+column_1_based,variable,notes
+1,Group,Group label
+2,Participant No.,Participant identifier
+3,Within-Group Rank,Within-group rank
+4,Age,
+5,Height (cm),
+6,Pre-Training Body Weight (kg),
+7,Post-Training Body Weight (kg),
+8,Pre-Training Muscle Mass (kg),
+9,Post-Training Muscle Mass (kg),
+10,Pre-Training Body Fat (%),
+11,Post-Training Body Fat (%),
+12,Pre-Training Skinfold Thickness (mm),
+13,Post-Training Skinfold Thickness (mm),
+14,Baseline Resting Heart Rate,
+15,Resting Heart Rate – Week 4,
+16,Resting Heart Rate – Week 8,
+17,Interval Training Heart Rate – Measurement 1 (65%),
+18,Interval Training Heart Rate – Measurement 1 (85%),
+19,Interval Training Heart Rate – Measurement 2 (65%),
+20,Interval Training Heart Rate – Measurement 2 (85%),
+21,Interval Training Heart Rate – Measurement 3 (65%),
+22,Interval Training Heart Rate – Measurement 3 (85%),
+23,Constant-Speed Training Heart Rate – Measurement 1,
+24,Constant-Speed Training Heart Rate – Measurement 2,
+25,Constant-Speed Training Heart Rate – Measurement 3,
