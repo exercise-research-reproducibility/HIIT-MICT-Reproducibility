@@ -1,4 +1,4 @@
-# HIIT–MICT reproducibility materials (revised)
+# HIIT–MICT reproducibility materials 
 
 Supporting materials for **Body Composition and Resting Heart Rate Responses to High-Intensity Interval and Moderate-Intensity Continuous Training: A Secondary Analysis**.
 
