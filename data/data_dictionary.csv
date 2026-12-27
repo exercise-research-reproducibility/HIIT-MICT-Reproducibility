@@ -6,21 +6,21 @@ column_1_based,variable,notes
 5,Height (cm),
 6,Pre-Training Body Weight (kg),
 7,Post-Training Body Weight (kg),
-8,Pre-Training Muscle Mass (kg),
-9,Post-Training Muscle Mass (kg),
+8,Pre-Training Muscle Mass (kg),Skeletal muscle mass (SMM); original archive header retained
+9,Post-Training Muscle Mass (kg),Skeletal muscle mass (SMM); original archive header retained
 10,Pre-Training Body Fat (%),
 11,Post-Training Body Fat (%),
-12,Pre-Training Skinfold Thickness (mm),
-13,Post-Training Skinfold Thickness (mm),
+12,Pre-Training Skinfold Thickness (mm),Sum of skinfold measurements (mm); original archive header retained
+13,Post-Training Skinfold Thickness (mm),Sum of skinfold measurements (mm); original archive header retained
 14,Baseline Resting Heart Rate,
 15,Resting Heart Rate – Week 4,
 16,Resting Heart Rate – Week 8,
-17,Interval Training Heart Rate – Measurement 1 (65%),
-18,Interval Training Heart Rate – Measurement 1 (85%),
-19,Interval Training Heart Rate – Measurement 2 (65%),
-20,Interval Training Heart Rate – Measurement 2 (85%),
-21,Interval Training Heart Rate – Measurement 3 (65%),
-22,Interval Training Heart Rate – Measurement 3 (85%),
-23,Constant-Speed Training Heart Rate – Measurement 1,
-24,Constant-Speed Training Heart Rate – Measurement 2,
-25,Constant-Speed Training Heart Rate – Measurement 3,
+17,Interval Training Heart Rate – Measurement 1 (65%),Archived training heart-rate label; not a verified intensity or adherence measurement
+18,Interval Training Heart Rate – Measurement 1 (85%),Archived training heart-rate label; not a verified intensity or adherence measurement
+19,Interval Training Heart Rate – Measurement 2 (65%),Archived training heart-rate label; not a verified intensity or adherence measurement
+20,Interval Training Heart Rate – Measurement 2 (85%),Archived training heart-rate label; not a verified intensity or adherence measurement
+21,Interval Training Heart Rate – Measurement 3 (65%),Archived training heart-rate label; not a verified intensity or adherence measurement
+22,Interval Training Heart Rate – Measurement 3 (85%),Archived training heart-rate label; not a verified intensity or adherence measurement
+23,Constant-Speed Training Heart Rate – Measurement 1,Archived training heart-rate label; not a verified intensity or adherence measurement
+24,Constant-Speed Training Heart Rate – Measurement 2,Archived training heart-rate label; not a verified intensity or adherence measurement
+25,Constant-Speed Training Heart Rate – Measurement 3,Archived training heart-rate label; not a verified intensity or adherence measurement
