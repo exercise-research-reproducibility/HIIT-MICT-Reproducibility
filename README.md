@@ -1,7 +1,5 @@
 # HIIT–MICT reproducibility materials (revised)
 
-> **Current version (27 December 2026):** Download [HIIT-MICT-Reproducibility_Updated.zip](HIIT-MICT-Reproducibility_Updated.zip) and extract it to a new directory. The instructions and paths below refer to the contents of this archive. The separately browsable files in the repository are retained from an earlier version.
-
 Supporting materials for **Body Composition and Resting Heart Rate Responses to High-Intensity Interval and Moderate-Intensity Continuous Training: A Secondary Analysis**.
 
 This package supports the revised analysis of 60 sedentary male adolescents (20 per assigned group). The participant-level archive is a values-only copy of the workbook used for the earlier analysis. Its 60 participant rows and 25 columns were checked against the latest supplied workbook; every value, including the pattern of missing training-HR fields, matched. No adult dataset is included.
