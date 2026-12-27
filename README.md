@@ -1,5 +1,7 @@
 # HIIT–MICT Reproducibility Materials
 
+> **Current version (27 December 2026):** [HIIT-MICT-Reproducibility_Updated.zip](HIIT-MICT-Reproducibility_Updated.zip) contains the reproducibility materials for the revised manuscript. Download and extract this archive, then follow its included README. The individual files and directories below are retained from the earlier version and should not be used to reproduce the revised manuscript.
+
 Supporting materials for a secondary analysis of 60 adolescents (20 HIIT, 20 MICT, 20 control). The adult dataset is not included in this analytical package.
 
 ## Contents
