@@ -61,6 +61,8 @@ python run_all.py --full-ml
 | PCA/clustering | `audit_pca_loadings.csv`, `audit_pca_variance.csv`, `audit_clusters.csv`, `audit_centroids.csv` |
 
 
+For Table S2, residual normality and variance tests use the primary ANCOVA model for each outcome (separate slopes for body fat percentage; common slopes otherwise).
+
 ## ML
 
 Classification uses 50 repeats of stratified five-fold CV, four sets of change-score features, and participant-level average OOF probabilities. Regression uses 10 repeats of stratified outer five-fold CV, training-fold standardization for ridge and inner LOO selection, four-fold RF grid search, training-fold mean and ratio-based benchmarks. Percentile ranges across outer repeats are descriptive rather than independent-sample confidence intervals.
