@@ -119,7 +119,9 @@ for o in outcomes:
     primX=Xi if o=='BF' else X
     adj=fit(np.column_stack([primX,bmi]),post)
     f_int=((a['sse']-b['sse'])/2)/(b['sse']/b['df'])
-    sh=stats.shapiro(a['res']); lev=stats.levene(*[a['res'][g==k] for k in groups],center='median')
+    # Assess residual assumptions for the primary model of each outcome.
+    sh=stats.shapiro(primary['res'])
+    lev=stats.levene(*[primary['res'][g==k] for k in groups],center='median')
     assumptions.append(dict(outcome=o,common_slope=a['beta'][3],slope_SE=np.sqrt(a['V'][3,3]),
                             interaction_F=f_int,interaction_df_num=2,interaction_df_den=b['df'],
                             interaction_p=stats.f.sf(f_int,2,b['df']),
